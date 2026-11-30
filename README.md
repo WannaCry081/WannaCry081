@@ -31,8 +31,6 @@ I'm open to full-stack, frontend, backend, or AI engineer roles. If you have an 
 </tr>
 </table>
 
-<br>
-
 <table>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/WannaCry081/PocketPal"><img src="https://github-readme-stats.vercel.app/api/pin/?username=WannaCry081&repo=PocketPal&bg_color=00000000&title_color=D97757&text_color=C9D1D9&icon_color=D97757&border_color=30363D&border_radius=14" width="100%" alt="PocketPal" /></a></td>
