@@ -1,28 +1,26 @@
 <div align="center">
 
-<img src="public/banner.svg" width="100%" alt="Ly, Full-Stack Software Engineer" />
-
 <a href="https://lirae-que-data.vercel.app"><img src="https://img.shields.io/badge/%F0%9F%8C%90_Visit_my_Portfolio-D97757?style=for-the-badge&labelColor=161B22" alt="Visit my Portfolio" /></a>
+
 <!-- TODO: add your links next to the portfolio button
 <a href="https://linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-D97757?style=for-the-badge&logo=gmail&logoColor=white&labelColor=161B22" alt="Email" /></a>
 -->
 
-</div>
+<img src="public/banner.svg" width="100%" alt="Ly, Full-Stack Software Engineer" />
 
-<h2 align="center">❯ ABOUT</h2>
-
-<div align="center">
-
-<p>Hi, I'm Ly, a full-stack software engineer currently working as a frontend engineer at <a href="https://prosple.com">Prosple</a>. I turn ideas into professional-grade applications for businesses, mostly using modern frameworks like Next.js, NestJS, Better Auth, TanStack, and more.</p>
-
-<p>Right now I'm exploring AI by building my own agentic engineering workflow to significantly boost my development productivity.</p>
-
-<p>I'm open to full-stack, frontend, backend, or AI engineer roles. If you have an idea, let's start brainstorming.</p>
 
 </div>
 
-<h2 align="center">❯ CURRENTLY WORKING ON</h2>
+## ❯ ABOUT
+
+Hi, I'm Ly, a full-stack software engineer currently working as a frontend engineer at [Prosple](https://prosple.com). I turn ideas into professional-grade applications for businesses, mostly using modern frameworks like Next.js, NestJS, Better Auth, TanStack, and more.
+
+Right now I'm exploring AI by building my own agentic engineering workflow to significantly boost my development productivity.
+
+I'm open to full-stack, frontend, backend, or AI engineer roles. If you have an idea, let's start brainstorming.
+
+## ❯ CURRENTLY WORKING ON
 
 <div align="center">
 
@@ -39,7 +37,7 @@
 
 </div>
 
-<h2 align="center">❯ TECH STACK</h2>
+## ❯ TECH STACK
 
 <div align="center">
 
@@ -51,7 +49,7 @@
 
 </div>
 
-<h2 align="center">❯ ACTIVITY</h2>
+## ❯ ACTIVITY
 
 <div align="center">
 
