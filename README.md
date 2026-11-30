@@ -24,9 +24,16 @@ I'm open to full-stack, frontend, backend, or AI engineer roles. If you have an 
 
 <div align="center">
 
-<a href="https://github.com/WannaCry081/React-Claude-Workflow"><img src="https://github-readme-stats.vercel.app/api/pin/?username=WannaCry081&repo=React-Claude-Workflow&bg_color=161B22&title_color=D97757&text_color=C9D1D9&icon_color=D97757&border_color=30363D&hide_border=false&border_radius=14" width="49%" align="top" alt="React-Claude-Workflow" /></a><a href="https://github.com/WannaCry081/Bunban"><img src="https://github-readme-stats.vercel.app/api/pin/?username=WannaCry081&repo=Bunban&bg_color=161B22&title_color=D97757&text_color=C9D1D9&icon_color=D97757&border_color=30363D&hide_border=false&border_radius=14" width="49%" align="top" alt="Bunban" /></a>
-<br>
-<a href="https://github.com/WannaCry081/PocketPal"><img src="https://github-readme-stats.vercel.app/api/pin/?username=WannaCry081&repo=PocketPal&bg_color=161B22&title_color=D97757&text_color=C9D1D9&icon_color=D97757&border_color=30363D&hide_border=false&border_radius=14" width="49%" align="top" alt="PocketPal" /></a><a href="https://github.com/WannaCry081/Bookstore-Flask-API"><img src="https://github-readme-stats.vercel.app/api/pin/?username=WannaCry081&repo=Bookstore-Flask-API&bg_color=161B22&title_color=D97757&text_color=C9D1D9&icon_color=D97757&border_color=30363D&hide_border=false&border_radius=14" width="49%" align="top" alt="Bookstore-Flask-API" /></a>
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/WannaCry081/React-Claude-Workflow"><img src="https://github-readme-stats.vercel.app/api/pin/?username=WannaCry081&repo=React-Claude-Workflow&bg_color=00000000&title_color=D97757&text_color=C9D1D9&icon_color=D97757&border_color=30363D&border_radius=14" width="100%" alt="React-Claude-Workflow" /></a></td>
+<td width="50%" valign="top"><a href="https://github.com/WannaCry081/Bunban"><img src="https://github-readme-stats.vercel.app/api/pin/?username=WannaCry081&repo=Bunban&bg_color=00000000&title_color=D97757&text_color=C9D1D9&icon_color=D97757&border_color=30363D&border_radius=14" width="100%" alt="Bunban" /></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/WannaCry081/PocketPal"><img src="https://github-readme-stats.vercel.app/api/pin/?username=WannaCry081&repo=PocketPal&bg_color=00000000&title_color=D97757&text_color=C9D1D9&icon_color=D97757&border_color=30363D&border_radius=14" width="100%" alt="PocketPal" /></a></td>
+<td width="50%" valign="top"><a href="https://github.com/WannaCry081/Bookstore-Flask-API"><img src="https://github-readme-stats.vercel.app/api/pin/?username=WannaCry081&repo=Bookstore-Flask-API&bg_color=00000000&title_color=D97757&text_color=C9D1D9&icon_color=D97757&border_color=30363D&border_radius=14" width="100%" alt="Bookstore-Flask-API" /></a></td>
+</tr>
+</table>
 
 </div>
 
