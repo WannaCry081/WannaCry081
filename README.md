@@ -2,11 +2,6 @@
 
 <a href="https://lirae-que-data.vercel.app"><img src="https://img.shields.io/badge/%F0%9F%8C%90_Visit_my_Portfolio-D97757?style=for-the-badge&labelColor=161B22" alt="Visit my Portfolio" /></a>
 
-<!-- TODO: add your links next to the portfolio button
-<a href="https://linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-D97757?style=for-the-badge&logo=gmail&logoColor=white&labelColor=161B22" alt="Email" /></a>
--->
-
 <img src="public/banner.svg" width="100%" alt="Ly, Full-Stack Software Engineer" />
 
 
@@ -19,6 +14,14 @@ Hi, I'm Ly, a full-stack software engineer currently working as a frontend engin
 Right now I'm exploring AI by building my own agentic engineering workflow to significantly boost my development productivity.
 
 I'm open to full-stack, frontend, backend, or AI engineer roles. If you have an idea, let's start brainstorming.
+
+<div align="center">
+
+<a href="mailto:liraedata59@gmail.com"><img src="https://img.shields.io/badge/Email-D97757?style=for-the-badge&logo=gmail&logoColor=white&labelColor=161B22" alt="Email" /></a>
+<a href="https://github.com/WannaCry081"><img src="https://img.shields.io/badge/GitHub-D97757?style=for-the-badge&logo=github&logoColor=white&labelColor=161B22" alt="GitHub" /></a>
+<a href="https://linkedin.com/in/lirae-que-data"><img src="https://img.shields.io/badge/LinkedIn-D97757?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyBmaWxsPSJ3aGl0ZSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPHRpdGxlPkxpbmtlZEluPC90aXRsZT48cGF0aCBkPSJNMjAuNDQ3IDIwLjQ1MmgtMy41NTR2LTUuNTY5YzAtMS4zMjgtLjAyNy0zLjAzNy0xLjg1Mi0zLjAzNy0xLjg1MyAwLTIuMTM2IDEuNDQ1LTIuMTM2IDIuOTM5djUuNjY3SDkuMzUxVjloMy40MTR2MS41NjFoLjA0NmMuNDc3LS45IDEuNjM3LTEuODUgMy4zNy0xLjg1IDMuNjAxIDAgNC4yNjcgMi4zNyA0LjI2NyA1LjQ1NXY2LjI4NnpNNS4zMzcgNy40MzNjLTEuMTQ0IDAtMi4wNjMtLjkyNi0yLjA2My0yLjA2NSAwLTEuMTM4LjkyLTIuMDYzIDIuMDYzLTIuMDYzIDEuMTQgMCAyLjA2NC45MjUgMi4wNjQgMi4wNjMgMCAxLjEzOS0uOTI1IDIuMDY1LTIuMDY0IDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3oiLz48L3N2Zz4%3D&labelColor=161B22" alt="LinkedIn" /></a>
+
+</div>
 
 ## ❯ CURRENTLY WORKING ON
 
