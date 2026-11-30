@@ -29,6 +29,11 @@ I'm open to full-stack, frontend, backend, or AI engineer roles. If you have an 
 <td width="50%" valign="top"><a href="https://github.com/WannaCry081/React-Claude-Workflow"><img src="https://github-readme-stats.vercel.app/api/pin/?username=WannaCry081&repo=React-Claude-Workflow&bg_color=00000000&title_color=D97757&text_color=C9D1D9&icon_color=D97757&border_color=30363D&border_radius=14" width="100%" alt="React-Claude-Workflow" /></a></td>
 <td width="50%" valign="top"><a href="https://github.com/WannaCry081/Bunban"><img src="https://github-readme-stats.vercel.app/api/pin/?username=WannaCry081&repo=Bunban&bg_color=00000000&title_color=D97757&text_color=C9D1D9&icon_color=D97757&border_color=30363D&border_radius=14" width="100%" alt="Bunban" /></a></td>
 </tr>
+</table>
+
+<br>
+
+<table>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/WannaCry081/PocketPal"><img src="https://github-readme-stats.vercel.app/api/pin/?username=WannaCry081&repo=PocketPal&bg_color=00000000&title_color=D97757&text_color=C9D1D9&icon_color=D97757&border_color=30363D&border_radius=14" width="100%" alt="PocketPal" /></a></td>
 <td width="50%" valign="top"><a href="https://github.com/WannaCry081/Bookstore-Flask-API"><img src="https://github-readme-stats.vercel.app/api/pin/?username=WannaCry081&repo=Bookstore-Flask-API&bg_color=00000000&title_color=D97757&text_color=C9D1D9&icon_color=D97757&border_color=30363D&border_radius=14" width="100%" alt="Bookstore-Flask-API" /></a></td>
@@ -44,8 +49,6 @@ I'm open to full-stack, frontend, backend, or AI engineer roles. If you have an 
 <img src="https://skillicons.dev/icons?i=ts,js,py,cs,dart,react,next,nodejs,nestjs,dotnet,flask&perline=11" alt="Languages and frameworks" />
 <br>
 <img src="https://skillicons.dev/icons?i=django,flutter,postgres,supabase,aws,docker,kubernetes,git,graphql,figma&perline=10" alt="Databases and tools" />
-<br>
-<img src="public/stack-ai.svg" width="338" height="48" alt="AI and frontend tools: Claude, Codex, TanStack, Better Auth, Motion, GSAP" />
 
 </div>
 
@@ -59,7 +62,6 @@ I'm open to full-stack, frontend, backend, or AI engineer roles. If you have an 
 <td width="50%" valign="middle"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=WannaCry081&layout=compact&card_width=450&bg_color=161B22&title_color=D97757&text_color=C9D1D9&icon_color=D97757&border_color=30363D&hide_border=false&border_radius=14" width="100%" alt="Top languages" /></td>
 </tr>
 </table>
-
 <img src="https://streak-stats.demolab.com/?user=WannaCry081&background=161B22&ring=D97757&fire=D97757&currStreakLabel=D97757&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E&stroke=30363D&border=30363D&card_width=495" alt="GitHub streak" />
 
 </div>
