@@ -21,25 +21,12 @@ I'm open to full-stack, frontend, backend, or AI engineer roles. If you have an 
 
 </div>
 
-## ❯ CURRENTLY WORKING ON
+## ❯ ACTIVE PROJECTS
 
-<div align="center">
-
-<table>
-<tr>
-<td width="50%" valign="top"><a href="https://github.com/WannaCry081/React-Claude-Workflow"><img src="https://github-readme-stats.vercel.app/api/pin/?username=WannaCry081&repo=React-Claude-Workflow&bg_color=00000000&title_color=D97757&text_color=C9D1D9&icon_color=D97757&border_color=30363D&border_radius=14" width="100%" alt="React-Claude-Workflow" /></a></td>
-<td width="50%" valign="top"><a href="https://github.com/WannaCry081/Bunban"><img src="https://github-readme-stats.vercel.app/api/pin/?username=WannaCry081&repo=Bunban&bg_color=00000000&title_color=D97757&text_color=C9D1D9&icon_color=D97757&border_color=30363D&border_radius=14" width="100%" alt="Bunban" /></a></td>
-</tr>
-</table>
-
-<table>
-<tr>
-<td width="50%" valign="top"><a href="https://github.com/WannaCry081/PocketPal"><img src="https://github-readme-stats.vercel.app/api/pin/?username=WannaCry081&repo=PocketPal&bg_color=00000000&title_color=D97757&text_color=C9D1D9&icon_color=D97757&border_color=30363D&border_radius=14" width="100%" alt="PocketPal" /></a></td>
-<td width="50%" valign="top"><a href="https://github.com/WannaCry081/Bookstore-Flask-API"><img src="https://github-readme-stats.vercel.app/api/pin/?username=WannaCry081&repo=Bookstore-Flask-API&bg_color=00000000&title_color=D97757&text_color=C9D1D9&icon_color=D97757&border_color=30363D&border_radius=14" width="100%" alt="Bookstore-Flask-API" /></a></td>
-</tr>
-</table>
-
-</div>
+| Project | Description | Stack | Status |
+| --- | --- | --- | --- |
+| [**Keyless**](https://github.com/WannaCry081/Keyless) | Local server that answers Anthropic and OpenAI API requests through your logged-in Claude or Codex CLI, so you can develop without a paid API key | Python · FastAPI · Docker | 🚧 In development |
+| [**Portfolio**](https://lirae-que-data.vercel.app) | Personal portfolio website, currently being redesigned | Next.js · TypeScript · Tailwind CSS · Vercel | 🔄 Renewing |
 
 ## ❯ TECH STACK
 
